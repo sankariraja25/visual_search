@@ -1,0 +1,4 @@
+{
+  "id_map": "../metadata/id_map.parquet",
+  "shape": "../embeddings/shape.json"
+}
